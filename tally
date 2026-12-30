@@ -8,7 +8,7 @@ parser = argparse.ArgumentParser(description="Tally a vote for a TOF election")
 parser.add_argument(
     "--election",
     type=str,
-    default="2025H2",
+    default="2026H2",
     help="The election to vote on",
 )
 args = parser.parse_args()
