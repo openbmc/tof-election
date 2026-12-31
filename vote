@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import random
 from typing import Dict, List, Tuple, Union, cast
 
 
@@ -15,6 +16,7 @@ def candidates(election: str) -> Tuple[int, List[str]]:
         result = cast(Dict[str, Union[int, List[str]]], json.load(f))
         seats = cast(int, result["seats"])
         candidates = cast(List[str], result["candidates"])
+        random.shuffle(candidates)
         return (seats, candidates)
 
 
